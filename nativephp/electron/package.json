@@ -1,9 +1,9 @@
 {
-    "name": "NativePHP",
+    "name": "laravel-dev",
     "version": "1.0.0",
-    "description": "A NativePHP Electron application",
+    "description": "A desktop file manager for Synology NAS systems",
     "main": "./out/main/index.js",
-    "author": "NativePHP",
+    "author": null,
     "homepage": "https://nativephp.com",
     "type": "module",
     "engines": {

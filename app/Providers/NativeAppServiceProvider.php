@@ -4,6 +4,7 @@ namespace App\Providers;
 
 use Native\Desktop\Facades\Window;
 use Native\Desktop\Contracts\ProvidesPhpIni;
+use Native\Desktop\Facades\Screen;
 
 class NativeAppServiceProvider implements ProvidesPhpIni
 {
@@ -14,7 +15,7 @@ class NativeAppServiceProvider implements ProvidesPhpIni
     public function boot(): void
     {
         Window::open()
-            ->title('Synology File Manager')
+            ->title('Dosya Yöneticisi')
             ->width(1200)
             ->height(800)
             ->minWidth(800)

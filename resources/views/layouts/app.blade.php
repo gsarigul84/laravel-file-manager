@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<html lang="tr">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -17,7 +17,7 @@
     <!-- Additional head content -->
     @stack('head')
 </head>
-<body class="bg-gray-50 font-sans antialiased">
+<body class="bg-gray-50  antialiased">
     <div id="app" class="min-h-screen flex flex-col">
         <!-- Application Header -->
         <header class="bg-white shadow-sm border-b border-gray-200 flex-shrink-0">

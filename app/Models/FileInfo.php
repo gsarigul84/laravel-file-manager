@@ -20,6 +20,7 @@ class FileInfo implements JsonSerializable
     public DateTime $modified;
     public string $extension;
     public string $iconType;
+    public bool $selected = false;
 
     /**
      * Create a new FileInfo instance
@@ -238,6 +239,7 @@ class FileInfo implements JsonSerializable
             'formattedDate' => $this->getFormattedDate(),
             'isDirectory' => $this->isDirectory(),
             'isFile' => $this->isFile(),
+            'selected' => false,
         ];
     }
 
